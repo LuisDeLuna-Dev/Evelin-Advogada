@@ -8,4 +8,4 @@ Site estático: basta abrir `index.html` ou publicar a pasta no GitHub Pages, Ve
 - `assets/`: fotos, logo e ícones
 
 ## Pendências
-Dados ainda entre colchetes no texto: número da OAB/UF, universidade, especialização, endereço, cidade e horário de atendimento.
+Dados ainda entre colchetes no texto: número da OAB, universidade, especialização e horário de abertura.
