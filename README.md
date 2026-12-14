@@ -8,4 +8,4 @@ Site estático: basta abrir `index.html` ou publicar a pasta no GitHub Pages, Ve
 - `assets/`: fotos, logo e ícones
 
 ## Pendências
-Dados ainda entre colchetes no texto: universidade e horário de abertura.
+Dado ainda entre colchetes no texto: horário de abertura.
